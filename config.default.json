@@ -1,0 +1,18 @@
+{
+  "IdleMinutes": 5,
+  "NightDim": false,
+  "NightDimBrightness": 0.88,
+  "NightDimBlue": 0.72,
+  "NightStart": 22,
+  "NightEnd": 6,
+  "FullscreenFirstMinutes": 25,
+  "RestCheckSeconds": 40,
+  "RestCheckWindowSeconds": 150,
+  "WeeklyReportDay": "Sunday",
+  "WeeklyReportHour": 20,
+  "Tiers": "40,90,120,180",
+  "Animation": true,
+  "AnimationMs": 420,
+  "Frosted": true,
+  "FrostedAlpha": 230
+}

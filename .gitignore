@@ -1,0 +1,11 @@
+# 运行时产生的数据，不进仓库
+state.json
+reminder.log
+config.json
+*.bak
+*.tmp
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store

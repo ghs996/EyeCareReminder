@@ -1,0 +1,18 @@
+字体说明
+========
+
+文件名：ZCOOLKuaiLe-Regular.ttf
+字体名：站酷快乐体（ZCOOL KuaiLe）
+来源：https://www.zcool.com.cn/special/zcoolfonts/
+授权：站酷官方免费字体，允许个人与企业免费商用，可随软件分发。
+
+用途：本工具卡片上的标题、按钮、倒数字体。字体缺失时脚本会自动
+回退到系统自带的 Microsoft YaHei UI，界面仍然可用，只是没那么圆。
+
+安装方式（不需要管理员权限）：
+  1. 双击本文件，点"安装"。若没有该选项，右键选择"为当前用户安装"。
+  2. 或者直接跑仓库根目录的 install.bat，安装脚本会自动处理。
+
+卸载：
+  设置 → 个性化 → 字体 → 搜索"站酷快乐体" → 删除
+  或运行 uninstall.ps1 -RemoveFont
